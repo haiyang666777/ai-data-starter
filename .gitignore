@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Data & models (large or sensitive artifacts)
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+*.csv
+!examples/sample_data.csv
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
